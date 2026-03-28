@@ -1,0 +1,98 @@
+{
+  "2026-03-27:u-4t2jr7pr:centaurusA:sensitive": {
+    "title": "Centaurus A / 今日观测",
+    "subtitle": "NGC 5128 Dust Lane",
+    "poem": "Date 2026-03-27 · 今天的涡旋更细腻，情绪在边缘处轻轻震荡。",
+    "realismNote": "椭圆星系主体被深色尘带切开，中心活动强，亮核与暗带形成强对比。",
+    "motionHint": "核心物质缓慢旋入，外环粒子低频脉动。",
+    "visual": {
+      "shapeDescriptor": "irregular",
+      "blackHoleVisibility": "visible",
+      "gasRatio": 0.62,
+      "particleRatio": 0.38,
+      "motionStyle": "pulse",
+      "viewTiltDeg": 30,
+      "palette": {
+        "primary": 276,
+        "secondary": 244,
+        "accent": 268,
+        "bgDeep": "#02050c",
+        "bgMid": "#0c1430"
+      }
+    },
+    "createdBy": "fallback",
+    "updatedAt": "2026-03-27T09:31:18.536Z"
+  },
+  "2026-03-27:qiwei-local:whirlpool:playful": {
+    "title": "Whirlpool / 今日观测",
+    "subtitle": "M51 Tidal Spiral",
+    "poem": "Date 2026-03-27 · 今天的粒子带着跳跃感，节奏比平常更灵动。",
+    "realismNote": "典型正面双臂螺旋，主盘臂区可见红色恒星形成结节，伴星 NGC 5195 核心偏暖白，潮汐桥连接两者。",
+    "motionHint": "核心物质缓慢旋入，外环粒子低频脉动。",
+    "visual": {
+      "shapeDescriptor": "spiral",
+      "blackHoleVisibility": "subtle",
+      "gasRatio": 0.48,
+      "particleRatio": 0.52,
+      "motionStyle": "swirl",
+      "viewTiltDeg": 30,
+      "palette": {
+        "primary": 206,
+        "secondary": 350,
+        "accent": 36,
+        "bgDeep": "#02050c",
+        "bgMid": "#0c1430"
+      }
+    },
+    "createdBy": "fallback",
+    "updatedAt": "2026-03-27T09:31:18.893Z"
+  },
+  "2026-03-28:u-4t2jr7pr:sombrero:reflective": {
+    "title": "Sombrero：星环之帽",
+    "subtitle": "M104 Lenticular Halo",
+    "poem": "帽檐收拢尘埃的光，核球燃起古老的沉默，像一枚旋转的银币投入深空。",
+    "realismNote": "M104核心明亮致密，尘埃带呈深棕红，边缘光晕呈淡黄橙，来自古老恒星的散射光。",
+    "motionHint": "核球缓慢自转，尘埃粒子沿环面轻微漂移，外围光晕呈柔和脉动。",
+    "visual": {
+      "shapeDescriptor": "ring",
+      "blackHoleVisibility": "subtle",
+      "gasRatio": 0.9,
+      "particleRatio": 0.8,
+      "motionStyle": "drift",
+      "viewTiltDeg": 30,
+      "palette": {
+        "primary": 232,
+        "secondary": 244,
+        "accent": 278,
+        "bgDeep": "#0f0f1a",
+        "bgMid": "#2c2c54"
+      }
+    },
+    "createdBy": "llm",
+    "updatedAt": "2026-03-28T05:21:59.992Z"
+  },
+  "2026-03-28:qiwei-local:centaurusA:sensitive": {
+    "title": "半人马座A",
+    "subtitle": "NGC 5128 Dust Lane",
+    "poem": "裂隙如刀，劈开椭圆的身体，光从深渊里升起。",
+    "realismNote": "椭圆星系主体呈浅黄，中心亮核偏白，尘埃带深棕近似黑，横穿星系核心，对比强烈。",
+    "motionHint": "中心核持续微亮脉冲，尘带边缘粒子缓慢漂移，整体呈轻微剪切运动。",
+    "visual": {
+      "shapeDescriptor": "elliptical",
+      "blackHoleVisibility": "subtle",
+      "gasRatio": 0.9,
+      "particleRatio": 0.8,
+      "motionStyle": "shear",
+      "viewTiltDeg": 30,
+      "palette": {
+        "primary": 232,
+        "secondary": 244,
+        "accent": 278,
+        "bgDeep": "#0B0C10",
+        "bgMid": "#1F2833"
+      }
+    },
+    "createdBy": "llm",
+    "updatedAt": "2026-03-28T05:22:15.985Z"
+  }
+}

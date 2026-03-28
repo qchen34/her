@@ -1,0 +1,20 @@
+{
+  "name": "her",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run -ws build",
+    "typecheck": "npm run -ws typecheck",
+    "test": "npm run -ws test --if-present"
+  },
+  "devDependencies": {
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}

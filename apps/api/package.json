@@ -1,0 +1,14 @@
+{
+  "name": "@her/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "build": "echo \"api build placeholder\"",
+    "typecheck": "echo \"api typecheck placeholder\""
+  },
+  "dependencies": {
+    "@her/shared-types": "0.1.0"
+  }
+}
